@@ -1,0 +1,15 @@
+{
+  "name": "SPORTUNION DaNo",
+  "short_name": "DaNo",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#020806",
+  "theme_color": "#04100d",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
